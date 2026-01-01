@@ -1,0 +1,33 @@
+{
+  "name": "pratos-e-papos",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "author": {
+    "name": "Leandro Medvedev",
+    "email": "leandromedvedev@hotmail.com",
+    "url": "https://github.com/leandromedvedev"
+  },
+  "repository": {
+    "url": "https://github.com/leandro-courses/pratos-e-papos"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.5.0",
+    "next": "16.1.1",
+    "react": "^18",
+    "react-dom": "^18",
+    "slugify": "^1.6.6",
+    "uuid": "^13.0.0",
+    "xss": "^1.0.15",
+    "zod": "^4.3.4"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.2",
+    "eslint-config-next": "16.1.1"
+  }
+}
